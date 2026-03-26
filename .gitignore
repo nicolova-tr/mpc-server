@@ -1,0 +1,29 @@
+# Environment
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Build
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test
+*.test
+*.out
+
+# Encrypted key data
+*.enc
+keydata/
+
+# OS
+.DS_Store
+
+# Claude
+.claude/
